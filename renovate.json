@@ -4,6 +4,7 @@
     "config:recommended"
   ],
   "pinDigests": true,
+  "platformAutomerge": false,
   "packageRules": [
     {
       "matchUpdateTypes": [
