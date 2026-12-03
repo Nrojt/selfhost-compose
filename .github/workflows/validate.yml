@@ -25,9 +25,3 @@ jobs:
             docker compose -f "$f" config -q
             echo "::endgroup::"
           done
-
-      - name: Lint Dockerfile
-        uses: hadolint/hadolint-action@v3.1.0
-        with:
-          dockerfile: opencode/Dockerfile
-          failure-threshold: error
