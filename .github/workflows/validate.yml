@@ -1,0 +1,33 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate Renovate config
+        run: npx --yes --package renovate renovate-config-validator
+
+      - name: Validate compose files
+        run: |
+          set -euo pipefail
+          for f in *.yaml; do
+            echo "::group::$f"
+            docker compose -f "$f" config -q
+            echo "::endgroup::"
+          done
+
+      - name: Lint Dockerfile
+        uses: hadolint/hadolint-action@v3.1.0
+        with:
+          dockerfile: opencode/Dockerfile
+          failure-threshold: error
