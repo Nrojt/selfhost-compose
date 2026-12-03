@@ -5,6 +5,7 @@
   ],
   "pinDigests": true,
   "platformAutomerge": false,
+  "internalChecksAsSuccess": true,
   "packageRules": [
     {
       "matchUpdateTypes": [
