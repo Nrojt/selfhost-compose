@@ -4,14 +4,22 @@
     "config:recommended"
   ],
   "pinDigests": true,
-  "platformAutomerge": false,
   "packageRules": [
     {
       "matchUpdateTypes": [
         "digest",
         "patch"
       ],
-      "automerge": true
+      "automerge": true,
+      "platformAutomerge": false
+    },
+    {
+      "matchUpdateTypes": [
+        "minor",
+        "major"
+      ],
+      "automerge": true,
+      "platformAutomerge": true
     }
   ],
   "docker-compose": {
