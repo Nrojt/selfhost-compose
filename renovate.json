@@ -4,6 +4,15 @@
     "config:recommended"
   ],
   "pinDigests": true,
+  "packageRules": [
+    {
+      "matchUpdateTypes": [
+        "digest",
+        "patch"
+      ],
+      "automerge": true
+    }
+  ],
   "docker-compose": {
     "managerFilePatterns": [
       "/^[^/]+\\.ya?ml$/"
