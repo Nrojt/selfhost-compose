@@ -5,7 +5,7 @@ services:
   jellyswarrm:
     # main, not a release: the image-redirect fix (LLukas22/Jellyswarrm#213) is unreleased. Renovate won't offer version
     # bumps while the tag is main, so switch back to a release tag once 0.3.2 exists.
-    image: ghcr.io/llukas22/jellyswarrm:main@sha256:82a2e0f1e822ee8be3f0e7c8c520e046135591ac0b1da55f2665759ca36a24f0
+    image: ghcr.io/llukas22/jellyswarrm:main@sha256:3fe8c33816ba0e187455406f5c53309d971b2ef8e48324a34930e50e0bb23f50
     restart: unless-stopped
     expose:
       - "3000"
