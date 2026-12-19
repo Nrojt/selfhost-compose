@@ -172,7 +172,7 @@ services:
       start_period: 30s
     restart: unless-stopped
   recyclarr:
-    image: "ghcr.io/recyclarr/recyclarr:9@sha256:65ddc1e37d3c85c19ac2fc0aacffe02595c805264014754060c418c1bf431691"
+    image: "ghcr.io/recyclarr/recyclarr:9@sha256:943f593c32a28ef808a29e376adee475ec3fd17bfa85289285e3c5c18a4a1d9b"
     user: "${PUID-1000}:${PGID-1000}"
     environment:
       - "TZ=${TZ}"
