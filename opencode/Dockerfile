@@ -1,6 +1,6 @@
 # Debian glibc for the Godot binary: official builds are glibc-linked and fail
 # under musl's gcompat shim, so they run against a private loader instead.
-FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS glibc
+FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS glibc
 
 FROM ghcr.io/anomalyco/opencode:2.6.4@sha256:a7cd119cf3188e9ef6644515f45feed443798af5eca1e2b6c5f78c07147f6779
 
